@@ -20,3 +20,7 @@ Desktop.ini
 tmp/
 temp/
 .cache/
+
+# Rust
+**/target/
+**/*.rs.bk
